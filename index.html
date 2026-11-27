@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>成都高新锦和医院口腔 · 温柔看牙 · 您的家庭口腔健康管家</title>
+  <meta name="description" content="成都高新锦和医院口腔（成都市高新区锦和西二街215号），服务高新新川社区家庭与上班族。集透明诊疗项目、Dr.莫讲牙7期3D科普影院、家庭代约与温情邻里礼遇于一体。" />
+  <link rel="icon" type="image/png" href="./assets/images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- 顶部悬浮玻璃导航 -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand-link">
+        <img src="./assets/images/dr-mo-avatar.jpg" alt="成都高新锦和医院口腔" class="brand-avatar" />
+        <div>
+          <div class="brand-name">成都高新锦和医院口腔</div>
+          <div class="brand-sub">CHENGDU HI-TECH · XINCHUAN</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#philosophy">诊疗理念</a>
+        <a href="#doctor">主理医师</a>
+        <a href="#services">透明项目</a>
+        <a href="#science">莫医生科普馆</a>
+        <a href="#referral">邻里礼遇</a>
+        <a href="#visit">来院预约</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="navBookBtn">在线预约</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="打开菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#philosophy">诊疗理念 &amp; 轻自测</a>
+      <a href="#doctor">主理医师画廊</a>
+      <a href="#services">透明诊疗项目</a>
+      <a href="#science">《莫医生讲牙齿》科普影院</a>
+      <a href="#referral">温情邻里礼遇</a>
+      <a href="#visit">来院指南 &amp; 预约</a>
+      <button type="button" class="btn btn-primary" id="mobileBookBtn">立即在线预约</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. 非对称杂志级首屏 Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">CHENGDU HI-TECH · 新川核心生活区 · 锦和西二街215号</div>
+          <h1 class="hero-title">
+            温柔看牙，<br />
+            先讲清原理，<br />
+            再轻柔操作。
+          </h1>
+          <p class="hero-desc">
+            立足成都高新区新川生活区，为周边上班族、宝妈与长辈提供省心、透明、有温度的一站式家庭口腔健康管理。没有晦涩术语与隐形推销，只有看得见的规范细节与半年周期守护。
+          </p>
+          <div class="hero-cta">
+            <button type="button" class="btn btn-primary" id="heroBookBtn">预约初诊数字筛查</button>
+            <a href="#science" class="btn btn-ghost">观看莫医生科普 <span aria-hidden="true">▸</span></a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <div class="metric-val">7 期</div>
+              <div class="metric-label">原创 3D 口腔科普</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-val">180 天</div>
+              <div class="metric-label">全家定期护牙守护</div>
+            </div>
+            <div class="metric-item">
+              <div class="metric-val">0 加项</div>
+              <div class="metric-label">透明项目价目清单</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <div class="frame-accent" aria-hidden="true"></div>
+            <img
+              src="./assets/images/dr-mo-hero.jpg"
+              alt="莫医生（Dr.莫讲牙）人像写真"
+              class="hero-portrait"
+            />
+            <div class="floating-badge">
+              <img src="./assets/images/dr-mo-avatar.jpg" alt="Dr.莫讲牙工作照" class="badge-thumb" />
+              <div>
+                <div class="badge-name">Dr. 莫讲牙 · 莫医生</div>
+                <div class="badge-role">口腔全科主理 · 3D 口腔科普作者</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 诊疗理念 & 30 秒口腔困扰轻自测 -->
+    <section class="section" id="philosophy">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">PHILOSOPHY &amp; QUICK SELF-CHECK</div>
+            <h2 class="section-title">先读懂牙齿在说什么，再从容走进诊室</h2>
+          </div>
+          <p class="section-lead">我们把每一次沟通当作半小时的家庭健康对话，先打消不确定感，再精准治疗。</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-num">01</div>
+            <h3>听得懂原理，才不怕看牙</h3>
+            <p>借助全口内窥镜与 3D 科普图示，让您亲眼看清牙齿、牙缝与牙龈的真实状态，告别“蒙着眼睛被动治疗”。</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-num">02</div>
+            <h3>180 天全家周期守护</h3>
+            <p>从大人半年规范洁牙、牙周建档，到孩子防蛀涂氟与父母缺牙定期评估，用有节律的预防替代临时救急。</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-num">03</div>
+            <h3>透明清单，温和不推销</h3>
+            <p>全院常规检查、洁牙、补牙与儿童防蛀项目均清晰列明包含步骤与适用边界，无任何隐形消费与强制加项。</p>
+          </article>
+        </div>
+
+        <div class="triage-panel">
+          <div class="triage-left">
+            <div class="triage-kicker">30 秒口腔困扰轻自测</div>
+            <h3>您或家人近期最关注哪类状况？</h3>
+            <p class="muted">点击左侧困扰标签，立即查看莫医生科普提示与推荐筛查方向：</p>
+            <div class="triage-pills" id="triagePills"></div>
+          </div>
+          <div class="triage-right" id="triageResult"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 主理医师人物画廊 -->
+    <section class="section section-tinted" id="doctor">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">CLINICAL GALLERY · DR. MO</div>
+            <h2 class="section-title">主理医师与温柔诊疗团队</h2>
+          </div>
+          <p class="section-lead">专业与耐心并行，让新川邻里在家门口享受不赶时间、充分沟通的精细看牙体验。</p>
+        </div>
+
+        <div class="doctor-mosaic">
+          <div class="mosaic-main">
+            <img
+              src="./assets/images/dr-mo-landscape.jpg"
+              alt="莫医生亲和人像"
+              class="mosaic-img-wide"
+            />
+            <div class="mosaic-caption">
+              <span>Dr. 莫讲牙 · 莫医生</span>
+              <small>坚持“先讲清原理，再轻柔操作”</small>
+            </div>
+          </div>
+
+          <div class="mosaic-side">
+            <div class="mosaic-portrait-wrap">
+              <img
+                src="./assets/images/dr-mo-editorial.jpg"
+                alt="莫医生肖像特写"
+                class="mosaic-img-tall"
+              />
+            </div>
+
+            <div class="doctor-bio-card">
+              <div class="bio-head">
+                <img src="./assets/images/dr-mo-avatar.jpg" alt="莫医生职业形象" class="bio-avatar" />
+                <div>
+                  <h3>莫医生 · Dr. 莫讲牙</h3>
+                  <p>口腔全科方向 · 锦和口腔科普主理人</p>
+                </div>
+              </div>
+              <p class="bio-text">
+                擅长将复杂的口腔解剖与预防逻辑转化为直观的三维画面与家常语言，在规范超声洁牙、牙周系统维护、美学树脂充填与家庭护牙习惯重塑中，尤其注重患者的舒适度与心理安全感。
+              </p>
+              <div class="bio-tags">
+                <span>规范超声洁牙</span>
+                <span>牙周健康建档</span>
+                <span>美学树脂补牙</span>
+                <span>一对一护牙宣教</span>
+              </div>
+              <div class="team-note">
+                <strong>多学科联合接诊保障：</strong>除全科与牙周日常维护外，院内同步配置儿童齿科预防、数字化正畸评估及种植/修复会诊支持，满足一家老小不同阶段的口腔诊疗需要（具体坐诊医师与执业信息以院内公示及挂号台为准）。
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 透明诊疗项目与价目清单 -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">TRANSPARENT CARE MENU</div>
+            <h2 class="section-title">透明诊疗项目与价目清单</h2>
+          </div>
+          <p class="section-lead">所有项目明确列出服务步骤、时长与医学谨慎提示，看牙预算一目了然。</p>
+        </div>
+
+        <div class="filter-bar" id="serviceFilters"></div>
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. 《莫医生讲牙齿》3D 科普影院（深玉曜石暗色高级视觉带） -->
+    <section class="section science-cinema" id="science">
+      <div class="container">
+        <div class="section-head section-head-dark">
+          <div>
+            <div class="section-eyebrow eyebrow-gold">DR. MO 3D DENTAL CINEMA · 全部 7 期完整播放</div>
+            <h2 class="section-title title-light">《莫医生讲牙齿》3D 口腔科普影院</h2>
+          </div>
+          <p class="section-lead lead-light">
+            点击任意剧集封面即可在线高清观看完整 3D 科普短片，同步阅读 ADA / NHS 医学依据与对应筛查建议。
+          </p>
+        </div>
+
+        <div class="cinema-grid" id="cinemaGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. 温情邻里礼遇 & 专属海报生成器 -->
+    <section class="section" id="referral">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">NEIGHBORHOOD CARE &amp; FAMILY PLAN</div>
+            <h2 class="section-title">把放心牙医，温柔介绍给关心的人</h2>
+          </div>
+          <p class="section-lead">拒绝强制转发与廉价砍价，只做合乎医疗规范的单层熟人健康礼遇与全家共享守护。</p>
+        </div>
+
+        <div class="referral-layout">
+          <div class="referral-info">
+            <div class="dual-benefit-cards">
+              <div class="benefit-box benefit-new">
+                <span class="benefit-pill">受邀好友（初诊新客）</span>
+                <h4>0 元全口数字检查 + 首洁立减 39 元</h4>
+                <p>通过好友名片/海报预约到院，可享免费内窥镜检查与医师面对面讲解，券后舒适洁牙仅 ¥59。</p>
+              </div>
+              <div class="benefit-box benefit-old">
+                <span class="benefit-pill pill-gold">推荐老客（感恩回馈）</span>
+                <h4>100 元全家通用券 + 200 护牙积分</h4>
+                <p>好友完成初诊到店后自动入账，抵扣券支持温情转赠父母或孩子；推荐满 3 人额外解锁免费洁牙 1 次。</p>
+              </div>
+            </div>
+
+            <div class="tiers-box" id="referralTiers"></div>
+
+            <div class="traceless-note">
+              <strong>🏥 锦和前台“无痕关怀接待”准则：</strong>
+              新客到院时，前台仅微笑告知“老会员特别关心您的健康，已为您申请好友专属初诊礼遇通道”，全程不提“返现/佣金”字眼，守护熟人之间的温暖体面。
+            </div>
+          </div>
+
+          <div class="poster-studio">
+            <div class="studio-head">
+              <h3>专属温情邀约海报生成器</h3>
+              <p>输入您的称呼，即时生成带有「成都高新锦和医院口腔」品牌与好友礼遇的分享海报</p>
+            </div>
+            <div class="studio-controls">
+              <label class="field-label" for="posterNameInput">您的推荐署名（如：林女士 / 张先生）</label>
+              <input id="posterNameInput" type="text" maxlength="12" value="林女士" placeholder="请输入您的称呼" />
+              <label class="field-label" for="posterGreetingInput">给好友的一句话祝福</label>
+              <input id="posterGreetingInput" type="text" maxlength="28" value="家门口的温柔牙医，先检查清楚再看牙" placeholder="选填简短寄语" />
+              <div class="studio-btns">
+                <button type="button" class="btn btn-primary" id="downloadPosterBtn">保存高清 PNG 海报</button>
+              </div>
+            </div>
+            <div class="poster-preview-wrap">
+              <canvas id="invitePosterCanvas" width="750" height="1080" aria-label="专属温情邀约海报预览"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. 常见问题 & 来院导览与在线预约 -->
+    <section class="section section-tinted" id="visit">
+      <div class="container">
+        <div class="visit-grid">
+          <div class="visit-left">
+            <div class="section-eyebrow">FAQ &amp; VISIT GUIDE</div>
+            <h2 class="section-title" style="margin-bottom:20px;">就诊答疑与新川院区指南</h2>
+
+            <div class="faq-list" id="faqList"></div>
+
+            <div class="clinic-card">
+              <h3>成都高新锦和医院口腔</h3>
+              <ul class="clinic-meta">
+                <li><strong>院区地址：</strong>成都市高新区锦和西二街215号（近新川核心生活区）</li>
+                <li><strong>接诊时间：</strong>周一至周日 09:00 – 18:30（午间无休，支持错峰预约）</li>
+                <li><strong>服务提示：</strong>院内总机与实时坐诊排班以挂号窗口及官方小程序公示为准</li>
+              </ul>
+              <div class="clinic-actions">
+                <button type="button" class="btn btn-outline btn-sm" id="copyAddrBtn">复制院区地址</button>
+                <a class="btn btn-outline btn-sm" id="amapLink" target="_blank" rel="noopener noreferrer">高德地图导航</a>
+                <a class="btn btn-outline btn-sm" id="baiduLink" target="_blank" rel="noopener noreferrer">百度地图导航</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="visit-right">
+            <div class="booking-card">
+              <div class="booking-head">
+                <span class="pill-soft">支持本人及家人代约</span>
+                <h3>提交在线预约登记</h3>
+                <p>填写后立即生成「到院参考预约凭证」，凭凭证码到院前台即可快速对接就诊。</p>
+              </div>
+
+              <form id="inlineBookingForm" class="booking-form">
+                <div class="form-row-2">
+                  <div class="field">
+                    <label for="bkPatient">就诊人姓名 / 称呼 *</label>
+                    <input id="bkPatient" name="patientName" required placeholder="如：林女士 / 宝宝小柚子" />
+                  </div>
+                  <div class="field">
+                    <label for="bkRelation">就诊人身份</label>
+                    <select id="bkRelation" name="relation">
+                      <option value="本人">本人就诊</option>
+                      <option value="孩子">代孩子预约</option>
+                      <option value="父母">代父母长辈预约</option>
+                      <option value="配偶/亲友">配偶 / 亲友</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="field">
+                    <label for="bkPhone">联系手机号 *</label>
+                    <input id="bkPhone" name="phone" type="tel" required placeholder="用于核验与复诊提醒" />
+                  </div>
+                  <div class="field">
+                    <label for="bkService">预约项目 *</label>
+                    <select id="bkService" name="serviceId"></select>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="field">
+                    <label for="bkDate">期望日期 *</label>
+                    <input id="bkDate" name="date" type="date" required />
+                  </div>
+                  <div class="field">
+                    <label for="bkSlot">期望时段 *</label>
+                    <select id="bkSlot" name="timeSlot">
+                      <option value="09:30">上午 09:30</option>
+                      <option value="10:30">上午 10:30</option>
+                      <option value="14:00">下午 14:00</option>
+                      <option value="15:30">下午 15:30</option>
+                      <option value="17:00">傍晚 17:00（下班错峰）</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="bkRef">推荐人称呼或口令（选填，老客推荐享初诊礼遇）</label>
+                  <input id="bkRef" name="referralNote" placeholder="如：林女士推荐 / JH-LIN88（无则留空）" />
+                </div>
+
+                <div class="field">
+                  <label for="bkRemark">补充说明（选填）</label>
+                  <textarea id="bkRemark" name="remark" rows="2" placeholder="如：容易紧张希望动作轻柔、带孩子首次看牙等"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">生成电子预约凭证</button>
+              </form>
+
+              <div class="saved-passes" id="savedPassesBox"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">成都高新锦和医院口腔 · 社区便民与家庭口腔健康管家</div>
+        <p class="footer-compliance" id="footerCompliance"></p>
+      </div>
+      <div class="footer-meta">
+        <span>成都市高新区锦和西二街 215 号</span>
+        <span>09:00 – 18:30 全年无休</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 视频播放灯箱弹窗 -->
+  <div class="modal-backdrop" id="videoModal" hidden aria-hidden="true">
+    <div class="modal-dialog video-dialog" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+      <button type="button" class="modal-close" id="closeVideoModal" aria-label="关闭视频弹窗">✕</button>
+      <div class="video-modal-grid">
+        <div class="video-stage">
+          <video id="cinemaPlayer" controls playsinline preload="metadata"></video>
+        </div>
+        <div class="video-meta" id="videoMetaBox"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 快捷预约弹窗（点击任意项目的“预约”打开） -->
+  <div class="modal-backdrop" id="bookModal" hidden aria-hidden="true">
+    <div class="modal-dialog book-dialog" role="dialog" aria-modal="true" aria-labelledby="bookModalTitle">
+      <button type="button" class="modal-close" id="closeBookModal" aria-label="关闭预约弹窗">✕</button>
+      <h3 id="bookModalTitle" style="margin:0 0 6px;">快速在线预约</h3>
+      <p class="muted" style="margin:0 0 14px;">确认信息后生成到院凭证，支持本人与家人代约</p>
+      <form id="modalBookingForm" class="booking-form">
+        <div class="field">
+          <label for="mbPatient">就诊人姓名 / 称呼 *</label>
+          <input id="mbPatient" name="patientName" required placeholder="如：林女士 / 爸爸" />
+        </div>
+        <div class="form-row-2">
+          <div class="field">
+            <label for="mbRelation">就诊人身份</label>
+            <select id="mbRelation" name="relation">
+              <option value="本人">本人就诊</option>
+              <option value="孩子">代孩子预约</option>
+              <option value="父母">代父母预约</option>
+              <option value="配偶/亲友">配偶 / 亲友</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="mbPhone">联系手机号 *</label>
+            <input id="mbPhone" name="phone" type="tel" required placeholder="请输入联系电话" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="mbService">预约项目 *</label>
+          <select id="mbService" name="serviceId"></select>
+        </div>
+        <div class="form-row-2">
+          <div class="field">
+            <label for="mbDate">期望日期 *</label>
+            <input id="mbDate" name="date" type="date" required />
+          </div>
+          <div class="field">
+            <label for="mbSlot">期望时段 *</label>
+            <select id="mbSlot" name="timeSlot">
+              <option value="09:30">上午 09:30</option>
+              <option value="10:30">上午 10:30</option>
+              <option value="14:00">下午 14:00</option>
+              <option value="15:30">下午 15:30</option>
+              <option value="17:00">傍晚 17:00</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="mbRef">推荐人称呼（选填）</label>
+          <input id="mbRef" name="referralNote" placeholder="如：林女士推荐（可享初诊礼遇）" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">确认并生成预约凭证</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="siteToast" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
